@@ -113,6 +113,11 @@ Archivos locales ignorados: No subas estado.json, workspace/ ni logs/ al reposit
 
 Portabilidad: Si deseás ejecutarlo en macOS o Windows, deberás reemplazar el llamado a xdg-open en open_folder() por open (macOS) o os.startfile (Windows).
 
+creado por los cli:
+<img width="823" height="648" alt="Captura de pantalla de 2026-11-30 05-05-51" src="https://github.com/user-attachments/assets/9a28b7ff-ce2c-433e-a0e1-0c200e628892" />
+ el script
+<img width="1180" height="673" alt="Captura de pantalla de 2026-11-30 04-46-17" src="https://github.com/user-attachments/assets/127cc7e2-a3fc-4d55-a478-2d273e2ba126" />
+
 Licencia
 
 MIT
